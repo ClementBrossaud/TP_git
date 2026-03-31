@@ -3,7 +3,7 @@
 #include <math.h>
 
 float area_circle(float radius) {
-    return M_PI * radius;
+    return M_PI * radius * radius;
 }
 
 float area_rect(float height, float width) {
